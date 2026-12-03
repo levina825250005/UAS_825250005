@@ -7,7 +7,6 @@ import Footer from "./components/Footer.jsx";
 import ChatWidget from "./components/ChatWidget.jsx";
 import ScrollTop from "./components/ScrollTop.jsx";
 import CallToAction from "./components/home/CallToAction.jsx";
-import GoogleMaps from "./components/home/GoogleMaps.jsx";
 import Home from "./pages/Home.jsx";
 import HomeTwo from "./pages/HomeTwo.jsx";
 import OurYachts from "./pages/OurYachts.jsx";
@@ -26,7 +25,7 @@ function ScrollToTop() {
 
 export default function App() {
   const location = useLocation();
-  // 3 halaman baru tidak memakai Google Maps & CallToAction (sesuai desain)
+  // halaman-halaman ini tidak memakai CallToAction (sesuai desain)
   const subPages = ["/our-yachts", "/popular-destinations", "/destinations-details", "/blog-grid", "/contact"];
   const isSubPage = subPages.includes(location.pathname);
 
@@ -48,7 +47,6 @@ export default function App() {
           <Route path="*" element={<Home />} />
         </Routes>
       </main>
-      {!isSubPage && <GoogleMaps />}
       {!isSubPage && <CallToAction />}
       <Footer />
       <ScrollTop />

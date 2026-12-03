@@ -1,0 +1,84 @@
+/* style buat bagian Our Location (peta + form) */
+
+.lokasi-section {
+  padding: 80px 0;
+  background: #f4f8fd;
+}
+
+/* kartu besar yang isinya peta + form */
+.lokasi-card {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* kiri (peta) warnanya biru tua */
+.peta-kiri {
+  background: #14224a;
+  color: white;
+  padding: 28px;
+}
+
+.peta-kiri h4 {
+  color: white;
+  margin-bottom: 8px;
+}
+
+.peta-kiri p {
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.peta-kiri iframe {
+  border-radius: 10px;
+}
+
+.tombol-maps {
+  display: inline-block;
+  margin-top: 16px;
+  background: #0ea5ea;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.tombol-maps:hover {
+  background: white;
+  color: #0ea5ea;
+}
+
+/* kanan (form) */
+.form-kanan {
+  padding: 32px;
+}
+
+.form-kanan h5 {
+  font-size: 24px;
+  margin-bottom: 18px;
+}
+
+.form-kanan .form-label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.form-kanan .form-control:focus {
+  border-color: #0ea5ea;
+  box-shadow: 0 0 0 3px rgba(14, 165, 234, 0.2);
+}
+
+.tombol-kirim {
+  width: 100%;
+  border: none;
+  background: #0ea5ea;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.tombol-kirim:hover {
+  background: #0b86bf;
+}

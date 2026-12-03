@@ -1,0 +1,15 @@
+/* biar dropdown Rental Duration kelihatan sama kayak kolom lainnya */
+.tombol-durasi {
+  width: 100%;
+  text-align: left;
+  background: #f3f4f6;
+  border: none;
+  padding: 9px 10px;
+  font-size: 11px;
+  border-radius: 3px;
+}
+
+.field .dropdown-menu {
+  width: 100%;
+  font-size: 12px;
+}

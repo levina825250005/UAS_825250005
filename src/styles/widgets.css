@@ -1,13 +1,13 @@
 .scroll-top {
   position: fixed;
-  right: 20px;
+  left: 20px;
   bottom: 20px;
   z-index: 900;
   width: 45px;
   height: 45px;
   border: 0;
   border-radius: 50%;
-  background: #333;
+  background: var(--blue);
   color: #fff;
   display: flex;
   align-items: center;
@@ -18,13 +18,13 @@
 }
 
 .scroll-top:hover {
-  background: #ff0000;
+  background: var(--blue-dark);
   transform: scale(1.1);
 }
 
 .chat-fab {
   position: fixed;
-  left: 20px;
+  right: 20px;
   bottom: 20px;
   z-index: 900;
   width: 46px;

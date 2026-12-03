@@ -1,0 +1,15 @@
+/* style tabel pricing */
+.tabel-harga {
+  background: white;
+}
+
+.tabel-harga .harga {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0ea5ea;
+}
+
+.tabel-harga .btn-primary {
+  background: #0ea5ea;
+  border-color: #0ea5ea;
+}
