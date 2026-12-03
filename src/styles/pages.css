@@ -1,0 +1,263 @@
+/* ===== Banner halaman (Our Yachts, Popular Destinations, Destinations Details) ===== */
+.page-hero {
+  position: relative;
+  height: 485px;
+  overflow: hidden;
+  background: var(--navy-deep);
+}
+
+.page-hero-bg {
+  position: absolute;
+  inset: 0;
+}
+
+.page-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(8, 20, 60, 0.55);
+}
+
+.page-hero-content {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.page-hero-content h1 {
+  color: #fff;
+  font-size: 48px;
+  margin: 0 0 12px;
+  animation: fadeUp 0.9s ease both;
+}
+
+.breadcrumb-x {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  font-family: var(--head-font);
+  font-size: 14px;
+  animation: fadeUp 0.9s 0.2s ease both;
+}
+
+.breadcrumb-x a {
+  color: #fff;
+}
+
+.breadcrumb-x a:hover {
+  color: var(--blue);
+}
+
+.breadcrumb-x i {
+  font-size: 10px;
+}
+
+/* ===== Kartu Our Yachts ===== */
+.yacht-card {
+  background: var(--blue-soft);
+  border-radius: 4px;
+  padding: 10px;
+  height: 100%;
+  transition: all 0.4s;
+}
+
+.yacht-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(20, 34, 74, 0.14);
+}
+
+.yacht-img {
+  height: 160px;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.yacht-card:hover .yacht-img img {
+  transform: scale(1.08);
+}
+
+.yacht-info {
+  margin-top: 12px;
+  border: 1px solid #e3e9f2;
+  border-radius: 3px;
+  padding: 14px;
+  background: var(--blue-soft);
+}
+
+.yacht-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: #6b7285;
+  text-transform: uppercase;
+}
+
+.yacht-top span {
+  font-weight: 600;
+}
+
+.yacht-info h5 {
+  font-family: var(--body-font);
+  font-size: 19px;
+  font-weight: 700;
+  margin: 14px 0 8px;
+}
+
+.yacht-info p {
+  font-size: 14px;
+  color: var(--text);
+  line-height: 1.8;
+  margin-bottom: 26px;
+}
+
+.yacht-price {
+  display: block;
+  color: var(--blue);
+  font-size: 20px;
+}
+
+@media (max-width: 991px) {
+  .page-hero {
+    height: 400px;
+  }
+
+  .page-hero-content h1 {
+    font-size: 38px;
+  }
+}
+
+@media (max-width: 575px) {
+  .page-hero {
+    height: 320px;
+  }
+
+  .page-hero-content h1 {
+    font-size: 30px;
+  }
+}
+
+/* ===== Banner versi pendek (Contact) ===== */
+.page-hero.short {
+  height: 365px;
+}
+
+@media (max-width: 575px) {
+  .page-hero.short {
+    height: 280px;
+  }
+}
+
+/* ===== Kartu Blog Grid ===== */
+.bgrid-card {
+  background: #fff;
+  border: 1px solid #dfe4ee;
+  border-radius: 3px;
+  overflow: hidden;
+  transition: all 0.4s;
+}
+
+.bgrid-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 30px rgba(20, 34, 74, 0.13);
+}
+
+.bgrid-card:hover img {
+  transform: scale(1.08);
+}
+
+.bgrid-body {
+  padding: 24px 18px 26px;
+}
+
+.bgrid-tag {
+  display: block;
+  font-size: 14px;
+  color: #6b7285;
+  padding-left: 20px;
+  margin-bottom: 14px;
+}
+
+.bgrid-body h5 {
+  font-size: 20px;
+  line-height: 1.4;
+  margin-bottom: 16px;
+}
+
+.bgrid-body a {
+  font-size: 14px;
+  color: #6b7285;
+}
+
+.bgrid-body a:hover {
+  color: var(--blue);
+}
+
+/* ===== Halaman Contact ===== */
+.contact-form h3 {
+  font-size: 30px;
+  margin-bottom: 18px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  border: 1px solid #cfe6f1;
+  background: #e6f8fe;
+  border-radius: 4px;
+  padding: 11px 18px;
+  font-size: 13px;
+  color: var(--navy);
+  outline: none;
+  transition: all 0.3s;
+  resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--blue);
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(14, 165, 234, 0.15);
+}
+
+.contact-form ::placeholder {
+  color: #6b7285;
+}
+
+.contact-submit {
+  width: 100%;
+  border: 0;
+  background: #e6f8fe;
+  color: var(--blue);
+  font-weight: 500;
+  font-size: 14px;
+  padding: 12px;
+  border-radius: 20px;
+  transition: all 0.3s;
+}
+
+.contact-submit:hover {
+  background: var(--blue);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.contact-map {
+  height: 375px;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.contact-map iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
